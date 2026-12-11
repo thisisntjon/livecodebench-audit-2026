@@ -1,0 +1,13 @@
+{
+  "audit_id": "livecodebench-audit-2026",
+  "release_version": "1.0.0",
+  "verified_date": "2026-12-10",
+  "corpus_N": 1055,
+  "critical_invalidating_count": 47,
+  "critical_invalidating_pct": 4.45,
+  "zero_pct_frontier_cohort_N": 53,
+  "zero_pct_frontier_defective": 28,
+  "zero_pct_frontier_critical": 27,
+  "self_repair_leetcode_formatting_bug_items": 444,
+  "codeforces_minus_1_month_date_errors": 9
+}

@@ -1,0 +1,73 @@
+{
+  "profile": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "livecodebench-audit-2026",
+  "title": "LiveCodeBench Full & Stratified Defect Audit (2026)",
+  "version": "1.0.0",
+  "created": "2026-12-10",
+  "description": "Executable defect audit of LiveCodeBench v1-v6 (1,055 items) with drop-in exclude/patch_harness overlay.",
+  "homepage": "https://simoneresearch.com/errata/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Jonathan Simone",
+      "organization": "Simone Systems Research",
+      "role": "author"
+    }
+  ],
+  "resources": [
+    {
+      "name": "ai_colophon.md",
+      "path": "AI_COLOPHON.md",
+      "mediatype": "text/markdown",
+      "bytes": 542,
+      "hash": "sha256:4a6e209dea420d6b0e6ce308c484afe2d9f799342ac08d7b9747c6c8aede2cef"
+    },
+    {
+      "name": "benign_exclusions.md",
+      "path": "BENIGN_EXCLUSIONS.md",
+      "mediatype": "text/markdown",
+      "bytes": 475,
+      "hash": "sha256:7eec5938f75fb0bd6155fcbdb4114ceae0ed55d8022c0ff9b6dc2ee8ff62c542"
+    },
+    {
+      "name": "citation.cff",
+      "path": "CITATION.cff",
+      "mediatype": "text/yaml",
+      "bytes": 295,
+      "hash": "sha256:95e12fa6c135119db115dae91fe9c34edd13ec9361f53fa6f498e14622beea11"
+    },
+    {
+      "name": "disputed.md",
+      "path": "DISPUTED.md",
+      "mediatype": "text/markdown",
+      "bytes": 440,
+      "hash": "sha256:e01486bba29adb630e9fa259c1321eadc4e61af07f36967f3e75ae6d7ef87640"
+    },
+    {
+      "name": "errata_rows.jsonl",
+      "path": "errata_rows.jsonl",
+      "mediatype": "application/x-ndjson",
+      "bytes": 48064,
+      "hash": "sha256:e3dc7d1a5a1e9c73b85cd309c29b67be16d54352e18e764b985d9dbf8f9c0940"
+    },
+    {
+      "name": "overlay_livecodebench.jsonl",
+      "path": "overlay_livecodebench.jsonl",
+      "mediatype": "application/x-ndjson",
+      "bytes": 8532,
+      "hash": "sha256:df5597af2351c9ccd14ba871e569816c8f91ad3771ec02b3e97ad4ba0826b1ed"
+    },
+    {
+      "name": "summary.json",
+      "path": "summary.json",
+      "mediatype": "application/json",
+      "bytes": 408,
+      "hash": "sha256:7b961bf26eeb24aeb95e0e582b1509f357c628e0a68cb3c219e74029b75c6d18"
+    }
+  ]
+}
