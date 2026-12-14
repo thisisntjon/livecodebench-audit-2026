@@ -2,8 +2,8 @@
   "profile": "https://datapackage.org/profiles/2.0/datapackage.json",
   "name": "livecodebench-audit-2026",
   "title": "LiveCodeBench Full & Stratified Defect Audit (2026)",
-  "version": "1.0.2",
-  "created": "2026-12-13",
+  "version": "1.0.3",
+  "created": "2026-12-14",
   "description": "Executable defect audit of LiveCodeBench v1-v6 (1,055 items) with drop-in exclude/patch_harness overlay, Apache Parquet, and MLCommons Croissant 1.1 metadata.",
   "homepage": "https://simoneresearch.com/errata/livecodebench/",
   "licenses": [
@@ -48,7 +48,7 @@
       "name": "CITATION.cff",
       "path": "CITATION.cff",
       "bytes": 309,
-      "hash": "sha256:c4a15b83b3de1d369a81a30fcdd7773f66aa94e79ba11a01c84e884b1eb9631a"
+      "hash": "sha256:33665f162d9b6ff1d2ab44f92a68fb5c17c012308ae9aee622c71d18a2b83809"
     },
     {
       "name": "COVERAGE.json",
@@ -60,7 +60,7 @@
       "name": "croissant.json",
       "path": "croissant.json",
       "bytes": 11145,
-      "hash": "sha256:f438e967a15ca5a8ebfff92ad23c7c4f827057d067ab05b92551b9d7aadf8c0a"
+      "hash": "sha256:b2d28791823f05342af17a9df0f8b92174132eebd29ecb5ba5a95ca3fb635b70"
     },
     {
       "name": "DISPUTED.md",
@@ -132,13 +132,13 @@
       "name": "README.md",
       "path": "README.md",
       "bytes": 2741,
-      "hash": "sha256:26379cd7477e92ef28cf498fc77d043fec3f83e0fb15eab6efb8fed3acfaa578"
+      "hash": "sha256:d0ea06bbe483bf8ec0a24cfc4549674abeb087232ddb32cdc1aae89dee384f9b"
     },
     {
       "name": "summary.json",
       "path": "summary.json",
-      "bytes": 1450,
-      "hash": "sha256:8e5fa2f8edbf90775a742e2cee32a98ef3a91caddab0facb64220374f6459f02"
+      "bytes": 1400,
+      "hash": "sha256:791df9b2c7b4bca40e1650b4a26b52f4224ba6726dfc3f954fa8910ce773a4c0"
     },
     {
       "name": "VERIFICATION.md",

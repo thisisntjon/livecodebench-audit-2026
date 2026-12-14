@@ -1,7 +1,7 @@
 {
   "audit_id": "livecodebench-audit-2026",
-  "release_version": "1.0.2",
-  "verified_date": "2026-12-13",
+  "release_version": "1.0.3",
+  "verified_date": "2026-12-14",
   "corpus_N": 1055,
   "critical_invalidating_count": 47,
   "critical_invalidating_pct": 4.45,
@@ -25,10 +25,9 @@
     "3026"
   ],
   "zero_pct_frontier_defective": 28,
-  "changes_in_v1_0_2": [
+  "changes_in_v1_0_3": [
+    "Clean non-force release superseding un-released tag v1.0.2 (removed accidental __pycache__ bytecode files via commit 5ed78178 and added .gitignore).",
     "Preserved all v1.0.1 public verification source files (COVERAGE.json, VERIFICATION.md, LICENSE-LiveCodeBench.txt, lcb_audit/lcb_grader.py, lcb_audit/verify_all_repros.py).",
-    "Updated qid 3230 metadata in errata_rows.jsonl from unknown/? to leetcode/medium/v1.",
-    "Logged post-freeze arc192_b private_test_cases[17] wrong-gold erratum in DISPUTED.md (exact 7,714-state minimax proof; 24/53 = 45.28% clean hard).",
-    "Added Apache Parquet (livecodebench_errata.parquet), MLCommons Croissant 1.1 (croissant.json), portable lcb_audit/paths.py, and regenerated LF SHA256SUMS.txt/json."
+    "Includes Apache Parquet (livecodebench_errata.parquet), MLCommons Croissant 1.1 (croissant.json), qid 3230 leetcode/medium/v1 fix, arc192_b minimax erratum (DISPUTED.md), and portable lcb_audit/paths.py."
   ]
 }

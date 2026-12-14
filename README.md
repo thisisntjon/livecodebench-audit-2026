@@ -1,4 +1,4 @@
-# LiveCodeBench Audit (2026) (v1.0.2)
+# LiveCodeBench Audit (2026) (v1.0.3)
 
 Full-corpus executable audit of `livecodebench/code_generation_lite` (`N = 1,055`), verified directly against LiveCodeBench's `testing_util.py` and `prompts/self_repair.py`. Part of the [Open Empirical Errata Ledger](https://simoneresearch.com/errata/livecodebench/).
 

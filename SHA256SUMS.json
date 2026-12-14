@@ -17,7 +17,7 @@
   },
   "CITATION.cff": {
     "bytes": 309,
-    "sha256": "c4a15b83b3de1d369a81a30fcdd7773f66aa94e79ba11a01c84e884b1eb9631a"
+    "sha256": "33665f162d9b6ff1d2ab44f92a68fb5c17c012308ae9aee622c71d18a2b83809"
   },
   "COVERAGE.json": {
     "bytes": 1238,
@@ -41,7 +41,7 @@
   },
   "README.md": {
     "bytes": 2741,
-    "sha256": "26379cd7477e92ef28cf498fc77d043fec3f83e0fb15eab6efb8fed3acfaa578"
+    "sha256": "d0ea06bbe483bf8ec0a24cfc4549674abeb087232ddb32cdc1aae89dee384f9b"
   },
   "VERIFICATION.md": {
     "bytes": 2079,
@@ -49,11 +49,11 @@
   },
   "croissant.json": {
     "bytes": 11145,
-    "sha256": "f438e967a15ca5a8ebfff92ad23c7c4f827057d067ab05b92551b9d7aadf8c0a"
+    "sha256": "b2d28791823f05342af17a9df0f8b92174132eebd29ecb5ba5a95ca3fb635b70"
   },
   "datapackage.json": {
     "bytes": 4811,
-    "sha256": "22526769f3384ea75935fe39ed44f2d6a39470d8b87e9a221a2750e1fc837c04"
+    "sha256": "c881f6a6e0709051ea03ce3c6abc3aa34b03fec58b68724ce2ed5eb054c4822b"
   },
   "errata_rows.jsonl": {
     "bytes": 52739,
@@ -84,7 +84,7 @@
     "sha256": "c359b668dc7b18dab449663b162a36ebe5bfee43f251595c9b988ab08f34fa89"
   },
   "summary.json": {
-    "bytes": 1450,
-    "sha256": "8e5fa2f8edbf90775a742e2cee32a98ef3a91caddab0facb64220374f6459f02"
+    "bytes": 1400,
+    "sha256": "791df9b2c7b4bca40e1650b4a26b52f4224ba6726dfc3f954fa8910ce773a4c0"
   }
 }

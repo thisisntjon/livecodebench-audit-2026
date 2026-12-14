@@ -24,11 +24,11 @@
   },
   "@type": "sc:Dataset",
   "conformsTo": "http://mlcommons.org/croissant/1.1",
-  "name": "LiveCodeBench 2026 Forensic Errata Audit (v1.0.2)",
+  "name": "LiveCodeBench 2026 Forensic Errata Audit (v1.0.3)",
   "description": "Four-task executable forensic audit of pinned LiveCodeBench v1-v6 snapshots (N=1,055 Code Generation, Self-Repair, 479 Code Execution v2, 442 Test Output Prediction): 47 locked Phase 1 Critical errata-row.v1 records plus reconciled post-freeze arc192_b erratum.",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "version": "1.0.2",
-  "datePublished": "2026-12-13",
+  "version": "1.0.3",
+  "datePublished": "2026-12-14",
   "creator": {
     "@type": "Person",
     "name": "Jonathan Simone",
@@ -63,8 +63,8 @@
       "description": "Aggregate audit statistics, confidence intervals, and verification summary.",
       "contentUrl": "https://simoneresearch.com/errata/livecodebench/summary.json",
       "encodingFormat": "application/json",
-      "sha256": "8e5fa2f8edbf90775a742e2cee32a98ef3a91caddab0facb64220374f6459f02",
-      "contentSize": "1450 B"
+      "sha256": "791df9b2c7b4bca40e1650b4a26b52f4224ba6726dfc3f954fa8910ce773a4c0",
+      "contentSize": "1400 B"
     },
     {
       "@type": "cr:FileObject",
