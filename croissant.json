@@ -1,0 +1,370 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "dct": "http://purl.org/dc/terms/",
+    "sc": "https://schema.org/",
+    "prov": "http://www.w3.org/ns/prov#",
+    "conformsTo": "dct:conformsTo",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "field": "cr:field",
+    "fileObject": "cr:fileObject",
+    "recordSet": "cr:recordSet",
+    "source": "cr:source",
+    "extract": "cr:extract",
+    "column": "cr:column",
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    }
+  },
+  "@type": "sc:Dataset",
+  "conformsTo": "http://mlcommons.org/croissant/1.1",
+  "name": "LiveCodeBench 2026 Forensic Errata Audit (v1.0.2)",
+  "description": "Four-task executable forensic audit of pinned LiveCodeBench v1-v6 snapshots (N=1,055 Code Generation, Self-Repair, 479 Code Execution v2, 442 Test Output Prediction): 47 locked Phase 1 Critical errata-row.v1 records plus reconciled post-freeze arc192_b erratum.",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "version": "1.0.2",
+  "datePublished": "2026-12-13",
+  "creator": {
+    "@type": "Person",
+    "name": "Jonathan Simone",
+    "url": "https://simoneresearch.com/about/"
+  },
+  "url": "https://simoneresearch.com/errata/livecodebench/",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "livecodebench_errata.parquet",
+      "name": "livecodebench_errata.parquet",
+      "description": "Flat Apache Parquet table of 47 verified errata-row.v1 records.",
+      "contentUrl": "https://simoneresearch.com/errata/livecodebench/livecodebench_errata.parquet",
+      "encodingFormat": "application/vnd.apache.parquet",
+      "sha256": "834d833baa9a9b1b92025bd3ae3cb127f9c6a8e7c47a98d8de2b2218b2a7f780",
+      "contentSize": "22149 B"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "errata_rows.jsonl",
+      "name": "errata_rows.jsonl",
+      "description": "Canonical errata-row.v1 newline-delimited JSON evidence rows.",
+      "contentUrl": "https://simoneresearch.com/errata/livecodebench/errata_rows.jsonl",
+      "encodingFormat": "application/x-ndjson",
+      "sha256": "7b7cf39446ac945a12ed0c1a18a75b3fdeb805fc47a4fc59e960e2849b56abe1",
+      "contentSize": "52739 B"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "summary.json",
+      "name": "summary.json",
+      "description": "Aggregate audit statistics, confidence intervals, and verification summary.",
+      "contentUrl": "https://simoneresearch.com/errata/livecodebench/summary.json",
+      "encodingFormat": "application/json",
+      "sha256": "8e5fa2f8edbf90775a742e2cee32a98ef3a91caddab0facb64220374f6459f02",
+      "contentSize": "1450 B"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "overlay_livecodebench.jsonl",
+      "name": "overlay_livecodebench.jsonl",
+      "description": "Non-destructive evaluation overlay (exclude / rekey / patch_harness actions).",
+      "contentUrl": "https://simoneresearch.com/errata/livecodebench/overlay_livecodebench.jsonl",
+      "encodingFormat": "application/x-ndjson",
+      "sha256": "c359b668dc7b18dab449663b162a36ebe5bfee43f251595c9b988ab08f34fa89",
+      "contentSize": "7028 B"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "livecodebench_errata",
+      "name": "livecodebench_errata",
+      "description": "47 locked Phase 1 Critical errata-row.v1 records for livecodebench/code_generation_lite.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "livecodebench_errata/erratum_id",
+          "name": "erratum_id",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "livecodebench_errata.parquet"
+            },
+            "extract": {
+              "column": "erratum_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "livecodebench_errata/audit_id",
+          "name": "audit_id",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "livecodebench_errata.parquet"
+            },
+            "extract": {
+              "column": "audit_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "livecodebench_errata/domain",
+          "name": "domain",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "livecodebench_errata.parquet"
+            },
+            "extract": {
+              "column": "domain"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "livecodebench_errata/target_id",
+          "name": "target_id",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "livecodebench_errata.parquet"
+            },
+            "extract": {
+              "column": "target_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "livecodebench_errata/target_uri",
+          "name": "target_uri",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "livecodebench_errata.parquet"
+            },
+            "extract": {
+              "column": "target_uri"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "livecodebench_errata/locator",
+          "name": "locator",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "livecodebench_errata.parquet"
+            },
+            "extract": {
+              "column": "locator"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "livecodebench_errata/severity",
+          "name": "severity",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "livecodebench_errata.parquet"
+            },
+            "extract": {
+              "column": "severity"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "livecodebench_errata/category",
+          "name": "category",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "livecodebench_errata.parquet"
+            },
+            "extract": {
+              "column": "category"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "livecodebench_errata/action",
+          "name": "action",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "livecodebench_errata.parquet"
+            },
+            "extract": {
+              "column": "action"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "livecodebench_errata/summary",
+          "name": "summary",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "livecodebench_errata.parquet"
+            },
+            "extract": {
+              "column": "summary"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "livecodebench_errata/evidence_observed",
+          "name": "evidence_observed",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "livecodebench_errata.parquet"
+            },
+            "extract": {
+              "column": "evidence_observed"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "livecodebench_errata/evidence_expected_or_rule",
+          "name": "evidence_expected_or_rule",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "livecodebench_errata.parquet"
+            },
+            "extract": {
+              "column": "evidence_expected_or_rule"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "livecodebench_errata/evidence_source_md5",
+          "name": "evidence_source_md5",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "livecodebench_errata.parquet"
+            },
+            "extract": {
+              "column": "evidence_source_md5"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "livecodebench_errata/evidence_source_sha256",
+          "name": "evidence_source_sha256",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "livecodebench_errata.parquet"
+            },
+            "extract": {
+              "column": "evidence_source_sha256"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "livecodebench_errata/evidence_verifier_cmd",
+          "name": "evidence_verifier_cmd",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "livecodebench_errata.parquet"
+            },
+            "extract": {
+              "column": "evidence_verifier_cmd"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "livecodebench_errata/evidence_primary_urls",
+          "name": "evidence_primary_urls",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "livecodebench_errata.parquet"
+            },
+            "extract": {
+              "column": "evidence_primary_urls"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "livecodebench_errata/canary_policy",
+          "name": "canary_policy",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "livecodebench_errata.parquet"
+            },
+            "extract": {
+              "column": "canary_policy"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "livecodebench_errata/license",
+          "name": "license",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "livecodebench_errata.parquet"
+            },
+            "extract": {
+              "column": "license"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "livecodebench_errata/verified_date",
+          "name": "verified_date",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "livecodebench_errata.parquet"
+            },
+            "extract": {
+              "column": "verified_date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "livecodebench_errata/metadata_json",
+          "name": "metadata_json",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "livecodebench_errata.parquet"
+            },
+            "extract": {
+              "column": "metadata_json"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

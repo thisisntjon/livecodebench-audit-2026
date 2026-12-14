@@ -1,13 +1,34 @@
 {
   "audit_id": "livecodebench-audit-2026",
-  "release_version": "1.0.1",
-  "verified_date": "2026-12-10",
+  "release_version": "1.0.2",
+  "verified_date": "2026-12-13",
   "corpus_N": 1055,
   "critical_invalidating_count": 47,
   "critical_invalidating_pct": 4.45,
+  "prior_known_errata_md": 16,
+  "novel_against_errata_md": 31,
+  "max_strictly_novel_critical_items": 25,
   "zero_pct_frontier_cohort_N": 53,
-  "zero_pct_frontier_defective": 28,
   "zero_pct_frontier_critical": 27,
+  "zero_pct_frontier_defective_phase1": 28,
+  "zero_pct_frontier_post_freeze_reclassified": 1,
+  "zero_pct_frontier_clean_hard_reconciled": 24,
+  "post_freeze_reclassified_qids": [
+    "arc192_b"
+  ],
+  "errata_false_positives_excluded": [
+    "abc327_b"
+  ],
   "self_repair_leetcode_formatting_bug_items": 444,
-  "codeforces_minus_1_month_date_errors": 9
+  "codeforces_minus_1_month_date_errors": 9,
+  "v4_release_slice_leak_qids": [
+    "3026"
+  ],
+  "zero_pct_frontier_defective": 28,
+  "changes_in_v1_0_2": [
+    "Preserved all v1.0.1 public verification source files (COVERAGE.json, VERIFICATION.md, LICENSE-LiveCodeBench.txt, lcb_audit/lcb_grader.py, lcb_audit/verify_all_repros.py).",
+    "Updated qid 3230 metadata in errata_rows.jsonl from unknown/? to leetcode/medium/v1.",
+    "Logged post-freeze arc192_b private_test_cases[17] wrong-gold erratum in DISPUTED.md (exact 7,714-state minimax proof; 24/53 = 45.28% clean hard).",
+    "Added Apache Parquet (livecodebench_errata.parquet), MLCommons Croissant 1.1 (croissant.json), portable lcb_audit/paths.py, and regenerated LF SHA256SUMS.txt/json."
+  ]
 }
