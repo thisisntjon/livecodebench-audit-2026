@@ -1,4 +1,4 @@
-# LiveCodeBench Audit (2026) — Release v1.0.0
+# LiveCodeBench Audit (2026) — Candidate v1.0.1
 
 Full-corpus executable audit of `livecodebench/code_generation_lite` (`N = 1,055`), verified directly against LiveCodeBench's `testing_util.py` and `prompts/self_repair.py`. Part of the [Open Empirical Errata Ledger](https://simoneresearch.com/errata/livecodebench/).
 
@@ -21,3 +21,11 @@ sha256sum -c SHA256SUMS.txt
 
 ## License & Citation
 Licensed under **CC-BY-4.0**. See `CITATION.cff`, `AI_COLOPHON.md`, and [simoneresearch.com/errata/livecodebench/](https://simoneresearch.com/errata/livecodebench/).
+
+## Reproduction source and coverage
+
+The published module command now has its retained source and upstream MIT notice in this repository. Read [VERIFICATION.md](VERIFICATION.md) before running it. Its 16 result cases cover 10 distinct problems and intersect only 8 of the 47 published target IDs; the command is not full 47-item reproduction. The public rows and overlay are unchanged. The separate ssr-benchmark-cve v0.2.0 library is a different package and release destination.
+
+## Reproduction source and coverage
+
+The published module command now has its retained source and upstream MIT notice in this repository. Read [VERIFICATION.md](VERIFICATION.md) before running it. Its 16 result cases cover 10 distinct problems and intersect only 8 of the 47 published target IDs; the command is not full 47-item reproduction. The public rows and overlay are unchanged. The separate ssr-benchmark-cve v0.2.0 library is a different package and release destination.

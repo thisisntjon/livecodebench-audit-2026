@@ -1,6 +1,6 @@
 {
   "audit_id": "livecodebench-audit-2026",
-  "release_version": "1.0.0",
+  "release_version": "1.0.1",
   "verified_date": "2026-12-10",
   "corpus_N": 1055,
   "critical_invalidating_count": 47,
