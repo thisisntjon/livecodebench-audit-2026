@@ -3,6 +3,10 @@
     "bytes": 294,
     "sha256": "59b3980be526a353b810cf67e61f8aee608a596516540e70def27f7acd23720d"
   },
+  ".gitignore": {
+    "bytes": 23,
+    "sha256": "6feaded4e28ea86e001a6751b4e3d960e8b7c31b9616ff9936b79297086e809b"
+  },
   "AI_COLOPHON.md": {
     "bytes": 542,
     "sha256": "4a6e209dea420d6b0e6ce308c484afe2d9f799342ac08d7b9747c6c8aede2cef"
@@ -48,8 +52,8 @@
     "sha256": "f438e967a15ca5a8ebfff92ad23c7c4f827057d067ab05b92551b9d7aadf8c0a"
   },
   "datapackage.json": {
-    "bytes": 4635,
-    "sha256": "4ab90f08295cc6ca3fc6e4a036ae1c04bb10526b3d71ebd6ab53be39f138276d"
+    "bytes": 4811,
+    "sha256": "22526769f3384ea75935fe39ed44f2d6a39470d8b87e9a221a2750e1fc837c04"
   },
   "errata_rows.jsonl": {
     "bytes": 52739,

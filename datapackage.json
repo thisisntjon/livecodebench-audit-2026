@@ -27,6 +27,12 @@
       "hash": "sha256:59b3980be526a353b810cf67e61f8aee608a596516540e70def27f7acd23720d"
     },
     {
+      "name": ".gitignore",
+      "path": ".gitignore",
+      "bytes": 23,
+      "hash": "sha256:6feaded4e28ea86e001a6751b4e3d960e8b7c31b9616ff9936b79297086e809b"
+    },
+    {
       "name": "AI_COLOPHON.md",
       "path": "AI_COLOPHON.md",
       "bytes": 542,
