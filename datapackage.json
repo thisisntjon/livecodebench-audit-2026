@@ -21,6 +21,12 @@
   ],
   "resources": [
     {
+      "name": ".gitattributes",
+      "path": ".gitattributes",
+      "bytes": 19,
+      "hash": "sha256:d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c"
+    },
+    {
       "name": ".github/workflows/verify.yml",
       "path": ".github/workflows/verify.yml",
       "bytes": 294,
@@ -53,8 +59,8 @@
     {
       "name": "COVERAGE.json",
       "path": "COVERAGE.json",
-      "bytes": 1238,
-      "hash": "sha256:428b8be71bf6b36031bc6bd738939ebfcc3626feba1c95480c7402a65f9cf141"
+      "bytes": 3341,
+      "hash": "sha256:b6952ec1b6ea4d7eb98b7e4933ec4d94383338cea8c68a3931c8abf61dc094c7"
     },
     {
       "name": "croissant.json",
@@ -97,6 +103,12 @@
       "path": "lcb_audit/verify_all_repros.py",
       "bytes": 11732,
       "hash": "sha256:ff4b3fe36a8f99bb0f359a27e78a25c38fd93e8c6713da3c148f1745e7f708bf"
+    },
+    {
+      "name": "lcb_audit/verify_dataset_free_repros.py",
+      "path": "lcb_audit/verify_dataset_free_repros.py",
+      "bytes": 26404,
+      "hash": "sha256:dc92dd4e62a8d6a84cc18effdc7503a457402b8db6438ebbc384514ec2264369"
     },
     {
       "name": "LICENSE",
@@ -143,8 +155,8 @@
     {
       "name": "VERIFICATION.md",
       "path": "VERIFICATION.md",
-      "bytes": 2079,
-      "hash": "sha256:44213d830de8ad68ddc2506cc1ba89dfbcb388bb70de723dc9efbe3dc89384a0"
+      "bytes": 3252,
+      "hash": "sha256:6bfdfdfe2be356600dce7f41721b919fdfaafbb0197f05edab869aabd5244c98"
     }
   ]
 }

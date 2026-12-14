@@ -32,3 +32,15 @@ Jonathan Simone / Simone Systems Research, derived from public audit commit
 64c008278a0b240130cef49a5fd8195d97b04bfa.
 
 The published data license is reproduced in LICENSE-DATA.txt. Data source: https://github.com/thisisntjon/livecodebench-audit-2026/tree/64c008278a0b240130cef49a5fd8195d97b04bfa. Creative Commons license: https://creativecommons.org/licenses/by/4.0/.
+
+## Dataset-Free Mechanism & Mathematical Theorem Verification (36/47)
+
+A separate, zero-dependency, dataset-free verification module (`lcb_audit/verify_dataset_free_repros.py`) runs offline without redistributing any protected upstream dataset text:
+
+```sh
+python -m lcb_audit.verify_dataset_free_repros --out /path/to/separate/dataset-free-repros.json
+```
+
+- Covers **36/47** published Critical claims (**+31 newly covered** from the 39 rows absent in `verify_all_repros.py`: 9 `float_no_tolerance`, 20 `multiple_valid_answers`, 2 mathematical-impossibility `wrong_gold_output` proofs [`abc397_d`, `arc189_a`], plus 5 harness/math claims from the original 8).
+- Explicitly separates **11/47** claims as `REQUIRES_OWNER_SNAPSHOT` (`1883_B`, `arc188_b`, `3308`, `3363`, `abc333_b`, `arc184_c`, `abc337_e`, `abc350_c`, plus original `3230`, `3344`, `abc355_e`). Partial sub-mechanism checks on `1883_B` and `abc350_c` are excluded from the 36/47 count.
+- **Boundary preserved:** Dataset-free mechanism/theorem checks do NOT verify upstream dataset file bytes; full 47-row upstream snapshot replay remains `NOT_VERIFIED` without owner-supplied `code_generation_lite` inputs.
