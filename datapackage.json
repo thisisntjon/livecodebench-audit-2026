@@ -2,7 +2,7 @@
   "profile": "https://datapackage.org/profiles/2.0/datapackage.json",
   "name": "livecodebench-audit-2026",
   "title": "LiveCodeBench Full & Stratified Defect Audit (2026)",
-  "version": "1.0.3",
+  "version": "1.0.5",
   "created": "2026-12-14",
   "description": "Executable defect audit of LiveCodeBench v1-v6 (1,055 items) with drop-in exclude/patch_harness overlay, Apache Parquet, and MLCommons Croissant 1.1 metadata.",
   "homepage": "https://simoneresearch.com/errata/livecodebench/",
@@ -29,8 +29,8 @@
     {
       "name": ".github/workflows/verify.yml",
       "path": ".github/workflows/verify.yml",
-      "bytes": 294,
-      "hash": "sha256:59b3980be526a353b810cf67e61f8aee608a596516540e70def27f7acd23720d"
+      "bytes": 3203,
+      "hash": "sha256:3df4a307a10b947bc30fd424d70eab7cef8b2024f483a3167ef7d21ce48845e2"
     },
     {
       "name": ".gitignore",
@@ -54,7 +54,7 @@
       "name": "CITATION.cff",
       "path": "CITATION.cff",
       "bytes": 309,
-      "hash": "sha256:33665f162d9b6ff1d2ab44f92a68fb5c17c012308ae9aee622c71d18a2b83809"
+      "hash": "sha256:9cae20a00acb965b762e28bb5fd41ed2162ddee0d946c23c6948229bca68b7ba"
     },
     {
       "name": "COVERAGE.json",
