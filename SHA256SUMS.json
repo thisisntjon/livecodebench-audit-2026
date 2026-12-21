@@ -1,7 +1,11 @@
 {
+  ".gitattributes": {
+    "bytes": 19,
+    "sha256": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c"
+  },
   ".github/workflows/verify.yml": {
-    "bytes": 294,
-    "sha256": "59b3980be526a353b810cf67e61f8aee608a596516540e70def27f7acd23720d"
+    "bytes": 3203,
+    "sha256": "3df4a307a10b947bc30fd424d70eab7cef8b2024f483a3167ef7d21ce48845e2"
   },
   ".gitignore": {
     "bytes": 23,
@@ -17,11 +21,11 @@
   },
   "CITATION.cff": {
     "bytes": 309,
-    "sha256": "33665f162d9b6ff1d2ab44f92a68fb5c17c012308ae9aee622c71d18a2b83809"
+    "sha256": "9cae20a00acb965b762e28bb5fd41ed2162ddee0d946c23c6948229bca68b7ba"
   },
   "COVERAGE.json": {
-    "bytes": 1238,
-    "sha256": "428b8be71bf6b36031bc6bd738939ebfcc3626feba1c95480c7402a65f9cf141"
+    "bytes": 3341,
+    "sha256": "b6952ec1b6ea4d7eb98b7e4933ec4d94383338cea8c68a3931c8abf61dc094c7"
   },
   "DISPUTED.md": {
     "bytes": 1000,
@@ -44,16 +48,16 @@
     "sha256": "d0ea06bbe483bf8ec0a24cfc4549674abeb087232ddb32cdc1aae89dee384f9b"
   },
   "VERIFICATION.md": {
-    "bytes": 2079,
-    "sha256": "44213d830de8ad68ddc2506cc1ba89dfbcb388bb70de723dc9efbe3dc89384a0"
+    "bytes": 3252,
+    "sha256": "6bfdfdfe2be356600dce7f41721b919fdfaafbb0197f05edab869aabd5244c98"
   },
   "croissant.json": {
     "bytes": 11145,
     "sha256": "b2d28791823f05342af17a9df0f8b92174132eebd29ecb5ba5a95ca3fb635b70"
   },
   "datapackage.json": {
-    "bytes": 4811,
-    "sha256": "c881f6a6e0709051ea03ce3c6abc3aa34b03fec58b68724ce2ed5eb054c4822b"
+    "bytes": 5233,
+    "sha256": "e73f43f4a19bc0960af00263e2f49fedeeafd7e41d1f6cd58f893980163201c9"
   },
   "errata_rows.jsonl": {
     "bytes": 52739,
@@ -74,6 +78,10 @@
   "lcb_audit/verify_all_repros.py": {
     "bytes": 11732,
     "sha256": "ff4b3fe36a8f99bb0f359a27e78a25c38fd93e8c6713da3c148f1745e7f708bf"
+  },
+  "lcb_audit/verify_dataset_free_repros.py": {
+    "bytes": 26404,
+    "sha256": "dc92dd4e62a8d6a84cc18effdc7503a457402b8db6438ebbc384514ec2264369"
   },
   "livecodebench_errata.parquet": {
     "bytes": 22149,
